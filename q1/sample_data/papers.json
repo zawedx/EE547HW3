@@ -1,0 +1,139 @@
+[
+  {
+    "arxiv_id": "2012.11510v1",
+    "title": "Design Rule Checking with a CNN Based Feature Extractor",
+    "authors": [
+      "Luis Francisco",
+      "Tanmay Lagare",
+      "Arpit Jain",
+      "Somal Chaudhary",
+      "Madhura Kulkarni",
+      "Divya Sardana",
+      "W. Rhett Davis",
+      "Paul Franzon"
+    ],
+    "abstract": "Design rule checking (DRC) is getting increasingly complex in advanced nodes technologies. It would be highly desirable to have a fast interactive DRC engine that could be used during layout. In this work, we establish the proof of feasibility for such an engine. The proposed model consists of a convolutional neural network (CNN) trained to detect DRC violations. The model was trained with artificial data that was derived from a set of $50$ SRAM designs. The focus in this demonstration was metal 1 rules. Using this solution, we can detect multiple DRC violations 32x faster than Boolean checkers with an accuracy of up to 92. The proposed solution can be easily expanded to a complete rule set.",
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2020-12-21T17:26:31Z",
+    "updated": "2020-12-21T17:26:31Z",
+    "abstract_stats": {
+      "total_words": 117,
+      "unique_words": 79,
+      "total_sentences": 8,
+      "avg_words_per_sentence": 14.625,
+      "avg_word_length": 4.854700854700854
+    }
+  },
+  {
+    "arxiv_id": "2012.11638v1",
+    "title": "Unsupervised in-distribution anomaly detection of new physics through conditional density estimation",
+    "authors": [
+      "George Stein",
+      "Uros Seljak",
+      "Biwei Dai"
+    ],
+    "abstract": "Anomaly detection is a key application of machine learning, but is generally focused on the detection of outlying samples in the low probability density regions of data. Here we instead present and motivate a method for unsupervised in-distribution anomaly detection using a conditional density estimator, designed to find unique, yet completely unknown, sets of samples residing in high probability density regions. We apply this method towards the detection of new physics in simulated Large Hadron Collider (LHC) particle collisions as part of the 2020 LHC Olympics blind challenge, and show how we detected a new particle appearing in only 0.08% of 1 million collision events. The results we present are our original blind submission to the 2020 LHC Olympics, where it achieved the state-of-the-art performance.",
+    "categories": [
+      "cs.LG",
+      "hep-ex",
+      "physics.data-an"
+    ],
+    "published": "2020-12-21T19:05:22Z",
+    "updated": "2020-12-21T19:05:22Z",
+    "abstract_stats": {
+      "total_words": 130,
+      "unique_words": 85,
+      "total_sentences": 5,
+      "avg_words_per_sentence": 26.0,
+      "avg_word_length": 5.176923076923077
+    }
+  },
+  {
+    "arxiv_id": "2012.11325v1",
+    "title": "Detecting Botnet Attacks in IoT Environments: An Optimized Machine Learning Approach",
+    "authors": [
+      "MohammadNoor Injadat",
+      "Abdallah Moubayed",
+      "Abdallah Shami"
+    ],
+    "abstract": "The increased reliance on the Internet and the corresponding surge in connectivity demand has led to a significant growth in Internet-of-Things (IoT) devices. The continued deployment of IoT devices has in turn led to an increase in network attacks due to the larger number of potential attack surfaces as illustrated by the recent reports that IoT malware attacks increased by 215.7% from 10.3 million in 2017 to 32.7 million in 2018. This illustrates the increased vulnerability and susceptibility of IoT devices and networks. Therefore, there is a need for proper effective and efficient attack detection and mitigation techniques in such environments. Machine learning (ML) has emerged as one potential solution due to the abundance of data generated and available for IoT devices and networks. Hence, they have significant potential to be adopted for intrusion detection for IoT environments. To that end, this paper proposes an optimized ML-based framework consisting of a combination of Bayesian optimization Gaussian Process (BO-GP) algorithm and decision tree (DT) classification model to detect attacks on IoT devices in an effective and efficient manner. The performance of the proposed framework is evaluated using the Bot-IoT-2018 dataset. Experimental results show that the proposed optimized framework has a high detection accuracy, precision, recall, and F-score, highlighting its effectiveness and robustness for the detection of botnet attacks in IoT environments.",
+    "categories": [
+      "cs.CR",
+      "cs.LG",
+      "cs.NI"
+    ],
+    "published": "2020-12-16T16:39:55Z",
+    "updated": "2020-12-16T16:39:55Z",
+    "abstract_stats": {
+      "total_words": 230,
+      "unique_words": 126,
+      "total_sentences": 12,
+      "avg_words_per_sentence": 19.166666666666668,
+      "avg_word_length": 5.339130434782609
+    }
+  },
+  {
+    "arxiv_id": "2012.11327v1",
+    "title": "Collaborative residual learners for automatic icd10 prediction using prescribed medications",
+    "authors": [
+      "Yassien Shaalan",
+      "Alexander Dokumentov",
+      "Piyapong Khumrin",
+      "Krit Khwanngern",
+      "Anawat Wisetborisu",
+      "Thanakom Hatsadeang",
+      "Nattapat Karaket",
+      "Witthawin Achariyaviriya",
+      "Sansanee Auephanwiriyakul",
+      "Nipon Theera-Umpon",
+      "Terence Siganakis"
+    ],
+    "abstract": "Clinical coding is an administrative process that involves the translation of diagnostic data from episodes of care into a standard code format such as ICD10. It has many critical applications such as billing and aetiology research. The automation of clinical coding is very challenging due to data sparsity, low interoperability of digital health systems, complexity of real-life diagnosis coupled with the huge size of ICD10 code space. Related work suffer from low applicability due to reliance on many data sources, inefficient modelling and less generalizable solutions. We propose a novel collaborative residual learning based model to automatically predict ICD10 codes employing only prescriptions data. Extensive experiments were performed on two real-world clinical datasets (outpatient & inpatient) from Maharaj Nakorn Chiang Mai Hospital with real case-mix distributions. We obtain multi-label classification accuracy of 0.71 and 0.57 of average precision, 0.57 and 0.38 of F1-score and 0.73 and 0.44 of accuracy in predicting principal diagnosis for inpatient and outpatient datasets respectively.",
+    "categories": [
+      "cs.IR",
+      "cs.LG"
+    ],
+    "published": "2020-12-16T07:07:27Z",
+    "updated": "2020-12-16T07:07:27Z",
+    "abstract_stats": {
+      "total_words": 169,
+      "unique_words": 116,
+      "total_sentences": 13,
+      "avg_words_per_sentence": 13.0,
+      "avg_word_length": 5.479289940828402
+    }
+  },
+  {
+    "arxiv_id": "2012.11333v1",
+    "title": "Ensemble model for pre-discharge icd10 coding prediction",
+    "authors": [
+      "Yassien Shaalan",
+      "Alexander Dokumentov",
+      "Piyapong Khumrin",
+      "Krit Khwanngern",
+      "Anawat Wisetborisu",
+      "Thanakom Hatsadeang",
+      "Nattapat Karaket",
+      "Witthawin Achariyaviriya",
+      "Sansanee Auephanwiriyakul",
+      "Nipon Theera-Umpon",
+      "Terence Siganakis"
+    ],
+    "abstract": "The translation of medical diagnosis to clinical coding has wide range of applications in billing, aetiology analysis, and auditing. Currently, coding is a manual effort while the automation of such task is not straight forward. Among the challenges are the messy and noisy clinical records, case complexities, along with the huge ICD10 code space. Previous work mainly relied on discharge notes for prediction and was applied to a very limited data scale. We propose an ensemble model incorporating multiple clinical data sources for accurate code predictions. We further propose an assessment mechanism to provide confidence rates in predicted outcomes. Extensive experiments were performed on two new real-world clinical datasets (inpatient & outpatient) with unaltered case-mix distributions from Maharaj Nakorn Chiang Mai Hospital. We obtain multi-label classification accuracies of 0.73 and 0.58 for average precision, 0.56 and 0.35 for F1-scores and 0.71 and 0.4 accuracy in predicting principal diagnosis for inpatient and outpatient datasets respectively.",
+    "categories": [
+      "cs.IR",
+      "cs.LG"
+    ],
+    "published": "2020-12-16T07:02:56Z",
+    "updated": "2020-12-16T07:02:56Z",
+    "abstract_stats": {
+      "total_words": 163,
+      "unique_words": 117,
+      "total_sentences": 14,
+      "avg_words_per_sentence": 11.642857142857142,
+      "avg_word_length": 5.423312883435583
+    }
+  }
+]
